@@ -1,4 +1,4 @@
-# 🤖 AI Meeting Assistant
+AI Meeting Intelligence Assistant
 
 > **An AI-powered meeting intelligence platform built from scratch with Python, local Whisper transcription, LLM-powered analysis, RAG, and ChromaDB.**
 
